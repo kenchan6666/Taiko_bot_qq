@@ -112,7 +112,7 @@ poetry run pytest --cov=src --cov-report=html
 
 ## 许可证
 
-MIT License
+dont have one
 
 ## 相关文档
 
